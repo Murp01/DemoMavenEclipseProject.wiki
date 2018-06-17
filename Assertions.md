@@ -2,4 +2,13 @@
 
 ### Is displayed
 
-This method identifies if an element is displayed on page.  This is not to be mixed up with an assertion that will check if an element is available on a page.  Sometimes they are within the DOM but they are not visible on the screen 
+This method identifies if an element is displayed on page.  This is not to be mixed up with an assertion that will check if an element is available on a page.  Sometimes they are within the DOM but they are not visible on the screen
+
+Example used
+
+	public void insight_KeywordDisplay(){
+		boolean status = TxtBox_Keyword.isDisplayed();
+		System.out.println(status);
+	}
+
+This will only print out the boolean status to the console.  I'm sure an assertion would be much better but this will do for now.  Maybe add an if statement that will fail the test if not present (for now) 
