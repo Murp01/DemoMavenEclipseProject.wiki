@@ -14,7 +14,14 @@ The problem as I understand it is that when a test is being executed, an instanc
 
 The solution was to create an abstract step definition file that contained a method called getDriver that would be inherited by each SD page.
 
-`public class AbstractPageStepDefinition {
+`Abstract Step Def file
+
+package stepDefinitions;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class AbstractPageStepDefinition {
 	protected static WebDriver driver;
 	
 	protected WebDriver getDriver(){
@@ -23,5 +30,6 @@ The solution was to create an abstract step definition file that contained a met
 		}
 		return driver;
 	}
-`
 
+}
+`
