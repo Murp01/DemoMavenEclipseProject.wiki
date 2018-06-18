@@ -8,3 +8,7 @@ Most online tutorials point towards using a Dependency Injection module to imple
 
 ### What is the cause of the problem with multiple SDs?
 
+The problem as I understand it is that when a test is being executed, an instance of a driver is created.  This driver instance state will change as it moves through each step definition method.  If using multiple step definition files the driver state will be reset when moving from one SD file to another so once it is implemented within the next SD file, it will have completely reset and will not carry out any actions
+
+### What was the solution?
+
