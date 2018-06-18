@@ -23,7 +23,12 @@ public class AbstractPageStepDefinition {
 		}
 		return driver;
 	}
-
 }
+
+I then removed the private static WebDriver line from each Step Def file and replaced them with
+
+	WebDriver driver = getDriver();
+
+Which calls the getDriver method from the abstract class.
 
 
