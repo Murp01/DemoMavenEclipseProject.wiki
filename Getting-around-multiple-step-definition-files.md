@@ -17,10 +17,8 @@ The solution was to create an abstract step definition file that contained a met
 `Abstract Step Def file
 
 package stepDefinitions;
-
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
-
 public class AbstractPageStepDefinition {
 	protected static WebDriver driver;
 	
@@ -30,6 +28,5 @@ public class AbstractPageStepDefinition {
 		}
 		return driver;
 	}
-
 }
 `
