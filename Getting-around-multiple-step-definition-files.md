@@ -14,6 +14,7 @@ The problem as I understand it is that when a test is being executed, an instanc
 
 The solution was to create an abstract step definition file that contained a method called getDriver that would be inherited by each SD page.
 
+
 public class AbstractPageStepDefinition {
 	protected static WebDriver driver;
 	
@@ -23,7 +24,6 @@ public class AbstractPageStepDefinition {
 		}
 		return driver;
 	}
-}
 
 I then removed the private static WebDriver line from each Step Def file and replaced them with
 
