@@ -1,6 +1,6 @@
-## # Summary
+## Summary
 
-## ### Problem
+## Problem
 
 The problem that has been bugging me for a while on different Cucumber frameworks I have attempted is using multiple step definition files.  This is necessary for large frameworks to separate the SD files into categories rather than using one humongous SD file for all the step definitions.
 
