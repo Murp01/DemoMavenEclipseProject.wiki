@@ -15,3 +15,6 @@ There are many different ways to execute the tests from within the project.  For
 Within the parameters of CucumberOptions Type 'features = "", glue={""}, monochrome = true
 
 ![](https://github.com/Murp01/Images/blob/master/CucumberMavenWiki/TesTRunners/EmptyTestRunner.PNG)
+
+
+![](https://github.com/Murp01/Images/blob/master/CucumberMavenWiki/TesTRunners/LocationsAddedToTestRunner.PNG)
