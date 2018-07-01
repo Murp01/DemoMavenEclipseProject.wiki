@@ -1,6 +1,6 @@
 ## Explicit wait
 
-## WebDriverWait class
+### WebDriverWait class
 
 The WebDriverWait class has a useful methods within its library that include 'Expected conditions' .  This is handy for when you need the browser to refresh or waiting until an elements state has changed (many more functions).
 
