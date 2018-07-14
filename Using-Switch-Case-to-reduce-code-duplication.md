@@ -37,3 +37,5 @@ Switch case in glue step def glue code
 		}
 	}
 ```
+
+The assertions for each case can be added within a separate switch case
