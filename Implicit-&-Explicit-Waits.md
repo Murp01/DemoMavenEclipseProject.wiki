@@ -17,3 +17,7 @@ After selecting the condition that will be used to assert the page is loaded sim
 
 ```WebDriverWait  wait =new WebDriverWait(driver,20);
 wait.until(ExpectedConditions.urlMatches("https://www.linklaters.com/en/insights"));```
+
+Implicit Wait
+
+```driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);```
