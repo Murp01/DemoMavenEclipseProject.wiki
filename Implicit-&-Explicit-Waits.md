@@ -15,9 +15,13 @@ Below this add the object followed by '.' to display all the WebDriverWait metho
 
 After selecting the condition that will be used to assert the page is loaded simply type  the condition within the parameters.
 
-```WebDriverWait  wait =new WebDriverWait(driver,20);
-wait.until(ExpectedConditions.urlMatches("https://www.linklaters.com/en/insights"));```
+```
+WebDriverWait  wait =new WebDriverWait(driver,20);
+wait.until(ExpectedConditions.urlMatches("https://www.linklaters.com/en/insights"));
+```
 
 Implicit Wait
 
-```driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);```
+```
+driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
+```
