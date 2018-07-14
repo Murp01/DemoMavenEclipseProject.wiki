@@ -3,7 +3,6 @@
 ### Assert a video plays automatically
 
 ```
-	@Then("^the video hero banner will play automatically$")
 	public void the_video_hero_banner_will_play_automatically() throws Throwable {
 		
 		if (driver.findElement(By.xpath("//span[@class='plyr__progress']/input[@class='plyr__progress--seek']")).getAttribute("value") != null){
