@@ -14,7 +14,7 @@ public class TestRunner {
 }
 ```
 
-Add tag to the scenarios that are to be ran from test runner
+### Add tag to the scenarios that are to be ran from test runner
 
 ```
 Feature: Primary Navigation
