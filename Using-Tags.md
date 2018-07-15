@@ -39,3 +39,5 @@ Scenario: Select languages from the primary navigation
 	Then the "Location03" version of the site will be opened
 ```
 This will run only the scenario highlight with @testruns (Click on Linklaters home button)
+
+### Run multiple scenarios
