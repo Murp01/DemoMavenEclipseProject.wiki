@@ -36,3 +36,29 @@ driver.findElement(By.xpath("//a[@href='/en/early-careers/our-opportunities']"))
 ```
 driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
 ```
+
+### JavascriptExecutor wait for page to load method
+
+While trying to run a test that required the driver to hover over the primary nav and select a title, there was a problem where after selecting the first title and then hovering over the primary nav again, the driver could not select another title.  The console would state that an object could not be found.  After trying various webdriverwait methods the title could still not be selected (even wait until element is selectable?).  I was unable to find a Selenium command that would wait for the full page to load.  
+
+I eventually looked up the best way to go about this and the solution lied in using JavascripExecutor command.  This is an interface that allows Selenium to execute Javadcript.  I will be going into more depth on this in another wikipage.  I created a method called jsWaitforPageToLoad.  This will run javascriptexecutor method that when called will force the test to wait until the webpage has fully loaded before proceeding.
+
+As you can see I have not added a throwable error (an assertion failed.
+
+```
+	public void jsWaitforPageToLoad(){
+		ExpectedCondition<Boolean> expectation = new
+	            ExpectedCondition<Boolean>() {
+	        public Boolean apply(WebDriver driver) {
+	            return ((JavascriptExecutor) driver).executeScript("return document.readyState").toString().equals("complete");
+	        }
+	    };
+	    try {
+	        Thread.sleep(1000);
+	        WebDriverWait wait = new WebDriverWait(driver, 30);
+	        wait.until(expectation);
+	    } catch (Throwable error) {
+	        //Assert.fail("Timeout waiting for Page Load Request to complete.");
+	    }
+	}
+```
