@@ -30,6 +30,7 @@ wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//a[@href='/e
 driver.findElement(By.xpath("//a[@href='/en/early-careers/our-opportunities']")).click();
 ```
 
+
 ### Implicit Wait
 
 ```
