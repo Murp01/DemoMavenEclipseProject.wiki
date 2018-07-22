@@ -8,4 +8,8 @@ Type 'import' below the package declaration at the top of the page and follow it
 import careerspageObjects.CareersCommon;
 ```
 
-### Calling the class object and instantiating an object
+### Calling a method from the imported class
+
+To call a class we must first instantiate a new object of that class (don't forget a class is a blueprint, so we need to create an object of the class from the blueprint, and from there we can call the method).
+
+Instantiated class
