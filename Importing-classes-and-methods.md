@@ -13,3 +13,9 @@ import careerspageObjects.CareersCommon;
 To call a class we must first instantiate a new object of that class (don't forget a class is a blueprint, so we need to create an object of the class from the blueprint, and from there we can call the method).
 
 Instantiated class
+
+```
+		CareersCommon careersCommon = new CareersCommon(driver);
+```
+
+That's right... I've added the driver object into the parameters
