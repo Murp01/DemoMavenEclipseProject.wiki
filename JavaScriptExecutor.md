@@ -11,3 +11,11 @@ Typing '.' outside of the parenthesis will display all the JavascriptExecutor co
 ![](https://github.com/Murp01/Images/blob/master/CucumberMavenWiki/JSE.commands.PNG)
 
 
+JavascriptExecutor method that will click on a page element.
+
+
+```
+	public void jsClickOnTitle03(){
+		((JavascriptExecutor)driver).executeScript("arguments[0].click()", Title03);
+	}
+```
