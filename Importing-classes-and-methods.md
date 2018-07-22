@@ -10,7 +10,7 @@ import careerspageObjects.CareersCommon;
 
 ### Calling a method from the imported class
 
-To call a class we must first instantiate a new object of that class (don't forget a class is a blueprint, so we need to create an object of the class from the blueprint, and from there we can call the method).
+To call a class we must first instantiate a new object of that class (don't forget a class is a blueprint, so we need to create an object of the class from the blueprint, and from there we can call the method).  Also, depending on how you want to access the method you can declare it either globally within the class (below the class constructor), or locally (within the method it is being called.
 
 Instantiated class
 
