@@ -44,6 +44,8 @@ This will run only the scenario highlight with @testruns (Click on Linklaters ho
 
 ### Test set Up
 
+I have added the Test set up and tear down into the common class.  It doesn't matter where it is added but it will run before each scenario executed in the test runner.
+
 ```
 	@Before
 	public void testSetUp() {
@@ -54,5 +56,15 @@ This will run only the scenario highlight with @testruns (Click on Linklaters ho
 A red squiggly line will appear below @Before.  Hover over to reveal the quick fix menu.  There will be two options to fix the issue by using class imports.  We will want to import the @Before class from Cucumber (not Junit despite tests being ran from there) so select 'import 'After' (cucumber.api.java) from the quick fix menu.  The import will appear at the top of the class (just below the package declaration.
 
 ```
-import cucumber.api.java.After;
+import cucumber.api.java.Before;
 ```
+
+### Test tear down
+
+```
+	@After
+	public void testTearDown() {
+		System.out.println("Test tear down");
+	}
+```
+
