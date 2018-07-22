@@ -41,3 +41,18 @@ Scenario: Select languages from the primary navigation
 This will run only the scenario highlight with @testruns (Click on Linklaters home button)
 
 ### Run multiple scenarios
+
+### Test set Up
+
+```
+	@Before
+	public void testSetUp() {
+	  System.out.println("Test set up");
+	}
+```
+
+A red squiggly line will appear below @Before.  Hover over to reveal the quick fix menu.  There will be two options to fix the issue by using class imports.  We will want to import the @Before class from Cucumber (not Junit despite tests being ran from there) so select 'import 'After' (cucumber.api.java) from the quick fix menu.  The import will appear at the top of the class (just below the package declaration.
+
+```
+import cucumber.api.java.After;
+```
