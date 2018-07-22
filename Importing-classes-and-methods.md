@@ -18,4 +18,8 @@ Instantiated class
 		CareersCommon careersCommon = new CareersCommon(driver);
 ```
 
-That's right... I've added the driver object into the parameters
+That's right... I've added the driver object into the parameters this is because... the new object will be passed into the driver?  Now to call the method we need to first type the name of the class followed by '.' to access all of the class object's methods/commands.  Select the command that needs to be called.
+
+```
+careersCommon.jsWaitforPageToLoad();
+```
