@@ -16,7 +16,7 @@ This will only print out the boolean status to the console.  I'm sure an asserti
 Assert there is content within a paragraph
 
 ```
-			String actualString = driver.findElement(By.xpath("//div[@class='accordionGeneral ui-accordion ui-widget ui-helper-reset']/div/p")).getText();
-			System.out.println(actualString);
-			Assert.assertFalse(actualString.isEmpty());
+	String actualString = driver.findElement(By.xpath("//div[@class='accordionGeneral ui-accordion ui-widget ui-helper-reset']/div/p")).getText();
+	System.out.println(actualString);
+	Assert.assertFalse(actualString.isEmpty());
 ```
