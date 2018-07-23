@@ -12,3 +12,11 @@ Example used
 	}
 
 This will only print out the boolean status to the console.  I'm sure an assertion would be much better but this will do for now.  Maybe add an if statement that will fail the test if not present (for now) 
+
+Assert there is content within a paragraph
+
+```
+			String actualString = driver.findElement(By.xpath("//div[@class='accordionGeneral ui-accordion ui-widget ui-helper-reset']/div/p")).getText();
+			System.out.println(actualString);
+			Assert.assertFalse(actualString.isEmpty());
+```
