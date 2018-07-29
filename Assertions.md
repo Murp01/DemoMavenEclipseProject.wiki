@@ -25,7 +25,16 @@ Assert there is content within a paragraph
 
 This is handy for when you have an expected value from a button, container, title, and you want to ensure that it is displayed correctly.
 
+
 ```
-		String topName = peopleWidgetNameTop.getText();
-		Assert.assertTrue(topName == "David Lopan");
+	@FindBy(how = How.XPATH, xpath = "(//span[@class='listCta__subtitle listCta__subtitle--top'])[1]")
+	private WebElement peopleWidgetName01;
+```
+
+
+```
+	public void assertPersonProfileName01(){
+		String topName = peopleWidgetName01.getText();
+		Assert.assertTrue(topName.equals("Charles Jacobs"));
+	}
 ```
