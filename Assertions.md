@@ -35,6 +35,6 @@ This is handy for when you have an expected value from a button, container, titl
 ```
 	public void assertPersonProfileName01(){
 		String topName = peopleWidgetName01.getText();
-		Assert.assertTrue(topName.equals("Charles Jacobs"));
+		Assert.assertTrue(topName.equals("David Lopan"));
 	}
 ```
