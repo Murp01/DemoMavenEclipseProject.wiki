@@ -1,3 +1,15 @@
+Using driver.findby to capture the webelement
+
+```
+driver.findElement(By.xpath("(//span[@class='listCta__subtitle listCta__subtitle--top'])[1]"));
+```
+
+Using Page Object Facotry find by to capture the webelement
+
+'''
+	@FindBy(how = How.XPATH, xpath = "(//span[@class='listCta__subtitle listCta__subtitle--top'])[1]")
+	private WebElement peopleWidgetName01;
+'''
 ### Contains
 
 //span[contains(text(),'Sort A-Z')]
