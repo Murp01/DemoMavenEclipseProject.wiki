@@ -20,3 +20,5 @@ Assert there is content within a paragraph
 	System.out.println(actualString);
 	Assert.assertFalse(actualString.isEmpty());
 ```
+
+### Assert a captured value caught in a variable matches an expected string value
