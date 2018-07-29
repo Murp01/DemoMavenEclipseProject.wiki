@@ -9,3 +9,7 @@ Xpath
 Xpath
 
 //div[@class='header__navDesktop']/ul/li/a[@href='/en/early-careers']
+
+An nth occurrence of a webelement
+
+(//span[@class='listCta__subtitle listCta__subtitle--top'])[1] 
