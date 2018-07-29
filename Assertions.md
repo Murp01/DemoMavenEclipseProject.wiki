@@ -22,3 +22,10 @@ Assert there is content within a paragraph
 ```
 
 ### Assert a captured value caught in a variable matches an expected string value
+
+This is handy for when you have an expected value from a button, container, title, and you want to ensure that it is displayed correctly.
+
+```
+		String topName = peopleWidgetNameTop.getText();
+		Assert.assertTrue(topName == "David Lopan");
+```
