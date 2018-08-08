@@ -12,5 +12,6 @@ Actions is a class for commands that take control of keyboard and mouse.  For ex
 If we want to build multiple actions we need to used .build.perform(); See below for an example whereby a title is hovered over and a secondary navigation from a drop down box is selected.
 
 ```
-Actions action = new Actions();			action.moveToElement(driver.findElement(By.xpath("//div[@class='header__navDesktop']/ul/li/a[@href='/en/about-us']"))).click().build().perform();
+Actions action = new Actions();
+			action.moveToElement(driver.findElement(By.xpath("//div[@class='header__navDesktop']/ul/li/a[@href='/en/about-us']"))).click().build().perform();
 ```
