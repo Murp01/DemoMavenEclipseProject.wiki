@@ -55,4 +55,30 @@ The difference between this argument and the one used for other methods like a s
 
 Note that in the above example we need to add the argument and its type within the methods parameters.  As per usual when writing the method within the POM we then have to enter the reference name of the element (from the find statement I hope you have created on in the POM) and use it to access the command.  In the example above we have placed in 3 commands.  The first two may not be necessary but there are times where you are forced to clear the input box.  The third command is our sendkeys command and this is were the argument that is passed from the Cucumber step, to the method's parameter needs to be added.
 
-Now we move back to the webpage's Step Definition file.  
+Now we move back to the webpage's Step Definition file. 
+
+Step Definition page
+
+We have already instantiated the FindLawyer page object within the method 
+
+```
+FindLawyerPOM findLawyer = new FindLawyerPOM(driver);
+```
+
+and called it "findLawyer" 
+
+This allows us to call the object and all of its methods within the method.  All we need to do is type "findLawyer" and then type "." to display all of the page objects methods.  So within the SD method type "findLawyer." and select the "TypeInInputName();" from the POM method drop down.  Then we add the argument into the parameters.
+
+```
+findLawyer.TypeInInputName(names);
+```
+
+The SD method should now appear as below.
+
+```
+	@Given("^Types \"([^\"]*)\" into the name input field$")
+	public void types_into_the_name_input_field(String names) throws Throwable {
+		FindLawyerPOM findLawyer = new FindLawyerPOM(driver);
+		findLawyer.TypeInInputName(names);	
+	}
+```  
