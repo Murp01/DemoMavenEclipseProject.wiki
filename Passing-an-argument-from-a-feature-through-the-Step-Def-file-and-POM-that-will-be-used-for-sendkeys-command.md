@@ -82,3 +82,5 @@ The SD method should now appear as below.
 		findLawyer.TypeInInputName(names);	
 	}
 ```  
+
+Now run the test from the test runner or Cucumber file and cross your fingers.  If it doesn't work you've done something wrong.  If it does work, a small nod of acknowledgment is your reward from the CucumberMaster.
