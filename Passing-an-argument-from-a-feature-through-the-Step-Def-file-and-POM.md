@@ -1,6 +1,13 @@
 ### What's up?
 
-One of my Cucumber steps has an argument that needs to be passed through the step definition method.  Can you help me GamesMaster, I'm having great difficulty with this?
+One of my Cucumber steps has an argument that needs to be passed through the step definition method.  Can you help me CucumberMaster, I'm having great difficulty with this?
+
+```
+Scenario: Find people dropdown search
+	Given the user is on the homepage
+	And clicks on the "Find People" link in the primary navigation
+	And Types "Michael" into the name input field
+```
 
 ### Solution
 
