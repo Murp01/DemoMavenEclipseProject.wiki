@@ -11,7 +11,35 @@ Scenario: Find people dropdown search
 
 ### Solution
 
-Oh dear boy, the answer really is quite obvious.  I feel you should go off and figure this out yourself.  However, you have caught me on a giving day.  The difference between this argument and the one used for other methods like a switch case statement is that the method in the POM also uses an argument.
+Oh dear boy, the answer really is quite obvious.  I feel you should go off and figure this out yourself.  However, you have caught me on a giving day.  
+
+First we need to create the method within the Step Definition file for the step.  We can either manually write out the method or run the Cucumber feature file to have a template created for us.  It should look something like:
+
+```
+@Given("^Types \"([^\"]*)\" into the name input field$")
+public void types_into_the_name_input_field(String arg1) throws Throwable {
+    // Write code here that turns the phrase above into concrete actions
+    throw new PendingException();
+}
+```
+
+We then need to delete the comment and the "throw new PendingException();".  Although not necessary we will change the name of the argument within the method's parameter to something relevant to what we are using as the argument.  For this example we will change it to "name".
+
+```
+public void types_into_the_name_input_field(String names) throws Throwable {
+```  
+
+Then the Page Object Model needs to be instantiated within the method so we can call its objects or methods.
+
+```
+	@Given("^Types \"([^\"]*)\" into the name input field$")
+	public void types_into_the_name_input_field(String names) throws Throwable {
+		FindLawyerPOM findLawyer = new FindLawyerPOM(driver);
+```
+
+
+
+The difference between this argument and the one used for other methods like a switch case statement is that the method in the POM also uses an argument.
 
 ```
 	public void TypeInInputName(String name){	
@@ -22,3 +50,5 @@ Oh dear boy, the answer really is quite obvious.  I feel you should go off and f
 ```
 
 Note that in the above example we need to add the argument and its type within the methods parameters.  As per usual when writing the method within the POM we then have to enter the reference name of the element (from the find statement I hope you have created on in the POM) and use it to access the command.  In the example above we have placed in 3 commands.  The first two may not be necessary but there are times where you are forced to clear the input box.  The third command is our sendkeys command and this is were the argument that is passed from the Cucumber step, to the method's parameter needs to be added.
+
+Now we move to the webpages Step Definition file.  
