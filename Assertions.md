@@ -38,3 +38,8 @@ This is handy for when you have an expected value from a button, container, titl
 		Assert.assertTrue(topName.equals("David Lopan"));
 	}
 ```
+
+
+## Assert hidden/enable
+
+Stale element = element no longer visible in DOM
