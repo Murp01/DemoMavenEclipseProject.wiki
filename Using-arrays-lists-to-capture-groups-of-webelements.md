@@ -39,7 +39,6 @@ At this point the code will iterate through all webelements that the cssLocator 
 				}
 ```
 This if statement will use the integer value from the 'i' iteration counter (from the for loop) to locate that iteration's value from the "returnProfile" list and check if it is displayed.  If it is displayed the code within the if statement will be executed.
-```
 
 ### Completed code
 
@@ -52,6 +51,24 @@ This if statement will use the integer value from the 'i' iteration counter (fro
 			for (int i = 0; i <returnProfile.size(); i++){			
 				if(returnProfile.get(i).isDisplayed()==true){
 					System.out.println("Is enabled");
+				}
+			}
+		}
+	}
+```
+
+## One step further (asserting that each webelement contains a string from the method's argument)
+
+```
+	@Given("^asserts all returned profiles names contain the word \"([^\"]*)\"$")
+	public void asserts_all_returned_profiles_names_contain_the_word(String arg1) throws Throwable {
+		
+		List<WebElement> returnProfile = driver.findElements(By.cssSelector("span[class='listCta__subtitle listCta__subtitle--top ellipsis']"));
+		if(returnProfile.size() >0){
+			for (int i = 0; i <returnProfile.size(); i++){			
+				if(returnProfile.get(i).isDisplayed()==true){	
+					System.out.println(returnProfile.get(i).getText());
+					Assert.assertTrue(returnProfile.get(i).getText().contains(arg1));	
 				}
 			}
 		}
