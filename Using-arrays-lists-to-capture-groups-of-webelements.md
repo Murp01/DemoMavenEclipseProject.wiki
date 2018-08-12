@@ -72,5 +72,8 @@ This if statement will use the integer value from the 'i' iteration counter (fro
 				}
 			}
 		}
+		else{
+			System.out.println("There are no names that match the search term " + arg1 + ".");
+		}
 	}
 ```
