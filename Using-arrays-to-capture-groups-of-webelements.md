@@ -8,5 +8,13 @@ Pleb, your prayers have been answered as I have decided to help you solve this r
 ```
 List<WebElement> returnProfile = driver.findElements(By.cssSelector("span[class='listCta__subtitle listCta__subtitle--top ellipsis']"));
 ```	
- 
+The code above creates a list called 'returnProfile' this uses findelements to locate the cssselector elements.  Each element it picks up with the class name entered in the parameters will be stored in the "returnProfile" list.
+We then create an if statement that will check if the list size is more than 0 (otherwise we will some code in an else statement eventually to deal with an empty list).  
+```
+		List<WebElement> returnProfile = driver.findElements(By.cssSelector("span[class='listCta__subtitle listCta__subtitle--top ellipsis']"));	
+		if(returnProfile.size() >0){
+}
+```
+
+If this condition is met we will then use a "for loop" to tell the executor how many time we must 
 
