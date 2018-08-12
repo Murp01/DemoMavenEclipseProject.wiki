@@ -33,3 +33,7 @@ First occurrence
 second occurrence
 
 (//span[@class='listCta__subtitle listCta__subtitle--top'])[2] 
+
+### CSS Selector
+
+(By.cssSelector("span[class='listCta__subtitle listCta__subtitle--top ellipsis']"))
