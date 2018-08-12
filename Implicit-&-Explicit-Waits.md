@@ -63,7 +63,7 @@ As you can see I have not added a throwable error (an assertion failed.
 	}
 ```
 
-Thread.Sleep
+## Thread.Sleep
 
 ```
 Thread.sleep(5000);
