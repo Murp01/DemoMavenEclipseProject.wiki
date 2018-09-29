@@ -1,11 +1,11 @@
-What are Cucumber hooks?
+## What are Cucumber hooks?
 
 
 NOTE: LOOK INTO RUNNING HOOKS ON ONLY SCENARIOS WHICH HAVE SPECIFIC TAGS
 
-How to implement Cucumber hooks
+## How to implement Cucumber hooks
 
-Implement @Before
+## Implement @Before @After
 
 
 This can be used to launch the webdriver and perhaps also launch the webpage.
