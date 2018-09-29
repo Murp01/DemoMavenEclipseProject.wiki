@@ -3,9 +3,9 @@ NOTE: LOOK INTO RUNNING HOOKS ON ONLY SCENARIOS WHICH HAVE SPECIFIC TAGS
 ## What are Cucumber hooks?
 
 
-## How to implement Cucumber hooks
 
-## Implement @Before @After
+
+## Implement @Before @After Cucumber hooks
 
 
 This can be used to launch the webdriver and perhaps also launch the webpage.
