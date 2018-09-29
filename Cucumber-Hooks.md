@@ -19,8 +19,14 @@ This can be used to launch the webdriver and perhaps also launch the webpage.
 	   } 
 ```
 
-3. Enter the below close for the after hook
+3. A red squiggley line will appear under the Before hook.  Hover over and select import "import cucumber.api.java.Before;"
+4. Enter the below close for the after hook
+```
+	   @After 
+	   public void cleanUp(){ 
+		   driver.close(); 
+	   } 
 ```
 
-```
+5. A red squiggley line will appear under the after hook.  Hover over and select "import cucumber.api.java.After;"
 
