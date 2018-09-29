@@ -1,6 +1,8 @@
 What are Cucumber hooks?
 
 
+NOTE: LOOK INTO RUNNING HOOKS ON ONLY SCENARIOS WHICH HAVE SPECIFIC TAGS
+
 How to implement Cucumber hooks
 
 Implement @Before
