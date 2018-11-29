@@ -72,7 +72,19 @@ import cucumber.api.java.Before;
 import cucumber.api.java.After;
 ```
 
-You can also put a tag within a hooks parameters.  This way you can create a hook that will only be ran with specific tags.  This can come in handy if you have hooks for each browser type.
+You can also put a tag within a hooks parameters.  
+```
+	@Before("@Chrome")
+	public void setup() {
+		System.setProperty("webdriver.chrome.driver", "C:\\Users\\pmurp\\eclipse-workspace\\WebdriverUniversityFramework\\src\\test\\java\\resources\\chromedriver.exe");
+		this.driver = new ChromeDriver();
+		this.driver.manage().window().maximize();
+		this.driver.manage().timeouts().pageLoadTimeout(60, TimeUnit.SECONDS);
+	}
+```
+
+This way you can create a hook that will only be ran with specific tags.  This can come in handy if you have hooks for each browser type.
+
 ```
 @Testing @Chrome	
 Scenario Outline: Login to account with credentials
