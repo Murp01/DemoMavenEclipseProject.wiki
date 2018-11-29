@@ -3,10 +3,10 @@ Occasionally when clicking on a link a new tab or window will open.  When automa
 Create a for loop which uses a string variable for the windowhandle
 
 
-`	@Given("^user enters \"([^\"]*)\" username$")`
-	`public void user_enters_username(String username) throws Throwable {`
-        `for (String windHandle : driver.getWindowHandles()) {`
-            `driver.switchTo().window(windHandle);`
-        `}`
-        `driver.findElement(By.id("text")).sendKeys(username);  `
-	`}`
+	@Given("^user enters \"([^\"]*)\" username$")
+	public void user_enters_username(String username) throws Throwable {
+        for (String windHandle : driver.getWindowHandles()) {
+            driver.switchTo().window(windHandle);
+        }
+        driver.findElement(By.id("text")).sendKeys(username);  
+	}
