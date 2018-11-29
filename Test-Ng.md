@@ -1,0 +1,1 @@
+Right click the project and select file and type the name of the test-ng file with the extension .xml
