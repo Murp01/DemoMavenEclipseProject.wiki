@@ -16,6 +16,10 @@ This takes the string from the alert box and first changes it lower case.  We th
 
 `		assertEquals(alert.getText().toString().toLowerCase().replaceAll("\\s", ""), message.toLowerCase().replaceAll("\\s", ""));`
 
+Accept the alert with 
+
+`alert.accept();`
+
 
 Dead easy that!
 
