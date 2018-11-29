@@ -72,6 +72,8 @@ import cucumber.api.java.Before;
 import cucumber.api.java.After;
 ```
 
+## Adding tags to hooks
+
 You can also put a tag within a hooks parameters.  
 ```
 	@Before("@Chrome")
