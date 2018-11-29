@@ -73,15 +73,18 @@ import cucumber.api.java.After;
 ```
 
 You can also put a tag within a hooks parameters.  This way you can create a hook that will only be ran with specific tags.  This can come in handy if you have hooks for each browser type.
-
 ```
 @Testing @Chrome	
 Scenario Outline: Login to account with credentials
 	Given user navigates to "<url>"
 	And user clicks on the login portal button
+	And user enters "<username>" username
+	And user enters "<password>"
+	When user clicks on the login button
+	Then the user should be prompted with the following prompt alert "<message>"
 ```
 
-You can then add the browser tag to run all tests that have been tagged for that browser or add an extra tag to run only specific browser tests.
+You can then add the browser tag to run all tests that have been tagged for that browser or add an extra tag to run only specific browser tests.  Add the tags to the main testrunner.
 
 ```
 		tags = {"@Chrome, @Testing"},
