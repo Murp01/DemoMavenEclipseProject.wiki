@@ -75,11 +75,14 @@ import cucumber.api.java.After;
 You can also put a tag within a hooks parameters.  This way you can create a hook that will only be ran with specific tags.  This can come in handy if you have hooks for each browser type.
 
 ```
-	@Before("@Firefox")
-	public void setupFF() {
-		System.setProperty("webdriver.gecko.driver", "C:\\Users\\pmurp\\eclipse-workspace\\WebdriverUniversityFramework\\src\\test\\java\\resources\\geckodriver.exe");
-		this.driver = new FirefoxDriver();
-		this.driver.manage().window().maximize();
-		this.driver.manage().timeouts().pageLoadTimeout(60, TimeUnit.SECONDS);
-	}
+@Testing @Chrome	
+Scenario Outline: Login to account with credentials
+	Given user navigates to "<url>"
+	And user clicks on the login portal button
+```
+
+You can then add the browser tag to run all tests that have been tagged for that browser or add an extra tag to run only specific browser tests.
+
+```
+		tags = {"@Chrome, @Testing"},
 ```
