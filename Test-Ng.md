@@ -1,3 +1,6 @@
+A test-ng xml can be added to the project to help guide which tests are run.  The xml file will contain instructions that when ran will select which test runner(s) to run.
+
+
 Right click the project and select file and type the name of the test-ng file with the extension .xml
 Add required code
 
