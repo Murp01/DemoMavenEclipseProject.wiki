@@ -42,7 +42,7 @@ This will run only the scenario highlight with @testruns (Click on Linklaters ho
 
 ### Run multiple scenarios
 
-### Test set Up
+### Test set Up hook
 
 I have added the Test set up and tear down into the common class.  It doesn't matter where it is added but it will run before each scenario executed in the test runner.
 
@@ -72,3 +72,14 @@ import cucumber.api.java.Before;
 import cucumber.api.java.After;
 ```
 
+You can also put a tag within a hooks parameters.  This way you can create a hook that will only be ran with specific tags.  This can come in handy if you have hooks for each browser type.
+
+```
+	@Before("@Firefox")
+	public void setupFF() {
+		System.setProperty("webdriver.gecko.driver", "C:\\Users\\pmurp\\eclipse-workspace\\WebdriverUniversityFramework\\src\\test\\java\\resources\\geckodriver.exe");
+		this.driver = new FirefoxDriver();
+		this.driver.manage().window().maximize();
+		this.driver.manage().timeouts().pageLoadTimeout(60, TimeUnit.SECONDS);
+	}
+```
