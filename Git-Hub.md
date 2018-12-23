@@ -1,9 +1,9 @@
-Go to directory
-Right click - Git bash
-type git init - creates local repo
-Github desktop add local repo
-Add summary and description
-Publish
+Go to directory >
+Right click - Git bash >
+type git init - creates local repo >
+Github desktop add local repo >
+Add summary and description >
+Publish >
 
 
 Adding repository to Eclipse
