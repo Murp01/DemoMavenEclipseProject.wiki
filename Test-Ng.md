@@ -1,3 +1,5 @@
+Testng will need to be installed from the marketplace
+
 A test-ng xml can be added to the project to help guide which tests are run.  The xml file will contain instructions that when ran will select which test runner(s) to run.
 
 
