@@ -5,6 +5,12 @@ Github desktop add local repo >
 Add summary and description >
 Publish >
 
+Cloning project
+Go to Git repo and select clone project.  
+Use copy button to copy url
+In Eclipse select File > Import and select "Git > projects from Git > Clone url"
+
+
 
 Adding repository to Eclipse
 
