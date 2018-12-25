@@ -40,7 +40,7 @@ The following method is handy for version control when the user stores the webdr
 	@Before()
 	public void setup() throws IOException {
 		System.setProperty("webdriver.chrome.driver", Paths.get(System.getProperty("user.dir"))
-				.toRealPath() + "src\\test\\java\\resources\\other\\chromedriver.exe");
+				.toRealPath() + "\\src\\test\\java\\resources\\other\\chromedriver.exe");
 		this.driver = new ChromeDriver();
 		this.driver.manage().window().maximize();
 		this.driver.manage().timeouts().pageLoadTimeout(123, TimeUnit.SECONDS);
