@@ -2,7 +2,7 @@ Go to directory >
 Right click - Git bash >
 type git init - creates local repo >
 Github desktop add local repo >
-Add summary and description >
+Add summary and description, add to master> 
 Publish >
 
 Cloning project
