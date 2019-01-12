@@ -53,3 +53,16 @@ The below method checks that each element in the list contains the string "ian" 
 		}		
 	}
 ```
+
+Same test but using an assertion to pass/fail test
+```
+	public void testMethod() throws InterruptedException{
+		Thread.sleep(3000);
+		List<WebElement> profileName = driver.findElements(By.xpath("//div[@class='col-sm-4 lawyerSearch__resultItem']/*/span[1]"));
+		for (WebElement we: profileName) {
+			String nameIs = we.getText();
+			nameIs = nameIs.toLowerCase();		
+			assertTrue(nameIs.contains("ian"));
+		}		
+	}
+```
