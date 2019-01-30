@@ -26,7 +26,7 @@ Using Page Object Facotry find by to capture the webelement
 
 ### An nth occurrence of a webelement
 
-First occurrence
+First occurrence (using indexes)
 
 (//span[@class='listCta__subtitle listCta__subtitle--top'])[1]
 
