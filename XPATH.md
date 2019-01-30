@@ -30,7 +30,13 @@ First occurrence
 
 (//span[@class='listCta__subtitle listCta__subtitle--top'])[1]
 
-second occurrence
+second occurrance
+
+Using axes xpath (child sibling etc) 
+
+This is an alternative to the index version above.  This is more precise as indexes can change
+
+//div[@class='contentContainer is-active']//p[preceding-sibling::p[child::strong[text()='Closing Date:']]]
 
 (//span[@class='listCta__subtitle listCta__subtitle--top'])[2] 
 
